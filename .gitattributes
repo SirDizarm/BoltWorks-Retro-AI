@@ -1,0 +1,5 @@
+* text=auto
+*.bin binary
+*.BIN binary
+*.BWR binary
+*.png binary

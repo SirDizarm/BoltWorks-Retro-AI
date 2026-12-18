@@ -1,0 +1,52 @@
+BOLTWORKS RETRO AI 0.1.1  /  Daniel Rydin
+For 32-bit Windows XP, x87, no SSE2. Offline. No installation.
+Copy BWRETRO to C:\BWRETRO and launch RETRO.EXE there.
+Leave all 15 files in C:\BWRETRO\STORY15. Do not combine them.
+Keep the laptop plugged in. Close other programs before testing.
+
+Click Edit story (F2) or Edit art (F3) to select the entire prompt.
+Type a replacement, or click in the field to edit a few words.
+Ctrl+A selects all. Each field takes up to 120 characters.
+
+1. Click Tiny story for a quick test using the embedded 260K model.
+2. Click Split story 15M to write a continuation using all the shards.
+   The 15M model is already packed. No need to click Pack 15M file.
+   Every token reads weights from disk. Give it time on old hardware.
+   The CPU runs one layer at a time with a 720,000-byte weight buffer.
+   Tokenizer, state, Windows and the UI require additional RAM.
+   Story text can be silly, repetitive or cut off. The app supplies HTML.
+3. Edit the SECOND line and click Draw from text. Try these sentences.
+   A purple robot and a yellow cat at night
+   Two red boats on the sea at sunset
+   A blue castle in snow
+   A small white rabbit and a big orange flower
+   Vocabulary: house tree flower rocket car cat rabbit robot boat castle fish smiley
+   Colors: red green blue yellow pink purple orange white black brown gray gold teal
+   Up to four subjects from left to right. Unsupported words are ignored.
+   A word parser, learned 32x32 sprites and procedural backgrounds produce a
+   144x80 scene enlarged 4x. This is a limited pixel-art tool, not diffusion.
+4. Play tic-tac-toe or Watch AI vs AI. Uses a tiny neural policy, no browser.
+5. The small box before REA filters text in one EXE or DLL you choose.
+   Blank finds phrases. The read-only scanner does not run the selected file.
+   No AI interpretation in this edition. Only inspect authorized files.
+   Reports may contain private text. Keep them local.
+
+Results appear in XP-RUN folders beside the EXE. For story tests, check
+MODEL.LOG, REPORT.TXT, RESULTS.TXT, TEXT.TXT and PAGE.HTM. For art, SCENE.BMP.
+After testing on the laptop, copy the new XP-RUN folders back to USB.
+
+Desktop repacking (optional)
+Put a copy of RETRO.EXE alone in a new writable directory on your main PC.
+Press Pack 15M file and choose the original karpathy/tinyllamas stories15M.bin
+SHA256 CD590644D963867A2B6E5A1107F51FAD663C41D79C149FBECBBB1F95FA81F49A.
+This exact checkpoint is the only supported source. GGUF is not supported.
+It writes a new STORY15 folder. It refuses to overwrite an existing folder.
+Copy the EXE and that directory together. Parts have integrity checks for
+transfer errors. Only use trusted weights. The 4-bit conversion is lossy.
+
+Original BoltWorks work copyright 2026 Daniel Rydin, MIT.
+Transformer adapted from Andrej Karpathy llama2.c, MIT. See LICENCES.
+https://github.com/karpathy/llama2.c/tree/350e04fe35433e6d2941dce5a1f53308f87058eb
+TinyStories weights and tokenizers from karpathy/tinyllamas
+https://huggingface.co/karpathy/tinyllamas/tree/0bd21da7698eaf29a0d7de3992de8a46ef624add
+Original neural sprite decoder and game policy trained on generated examples.
